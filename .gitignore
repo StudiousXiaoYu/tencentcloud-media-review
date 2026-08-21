@@ -1,0 +1,35 @@
+# Secrets and local configuration
+.env
+.env.*
+*.key
+*.pem
+credentials*.json
+secrets*.json
+
+# Runtime media and generated evidence
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wav
+*.mp3
+outputs/
+output/
+frames/
+evidence/
+experiment-results.json
+recovered-results.json
+operation-sop*.md
+*.log
+
+# Python and editor files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.idea/
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini

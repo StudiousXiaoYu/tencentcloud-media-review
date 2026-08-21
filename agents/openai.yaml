@@ -1,0 +1,5 @@
+interface:
+  display_name: "腾讯云录屏转教程"
+  short_description: "组合 VITA、ASR、OCR，把操作视频直接整理成图文教程或文章"
+  brand_color: "#2878D0"
+  default_prompt: "Use $tencentcloud-media-review to turn this narrated software video into an evidence-backed tutorial article with grouped step images."
